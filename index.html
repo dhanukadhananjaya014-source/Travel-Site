@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dhanuka Travel - Explore Sri Lanka</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#" class="nav-logo">✈️ Dhanuka Travel</a>
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="#destinations" class="nav-link">Destinations</a></li>
+        <li class="nav-item"><a href="#packages" class="nav-link">Packages</a></li>
+        <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="nav-item"><a href="#book" class="nav-btn">Book Now</a></li>
+      </ul>
+      <div class="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Image Slider Section -->
+  <section class="hero-slider" id="home">
+    <div class="slides-container">
+      
+      <!-- Slide 1 -->
+      <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80');">
+        <div class="hero-content">
+          <h1>Explore The Beauty Of Sri Lanka</h1>
+          <p>Discover breathtaking beaches, lush greenery, and ancient heritage with Dhanuka Travel.</p>
+          <a href="#packages" class="hero-btn">Explore Packages</a>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=80');">
+        <div class="hero-content">
+          <h1>Unforgettable Mountain Adventures</h1>
+          <p>Experience scenic views, hiking trails, and fresh mountain breezes.</p>
+          <a href="#destinations" class="hero-btn">View Destinations</a>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1600&q=80');">
+        <div class="hero-content">
+          <h1>Plan Your Dream Vacation</h1>
+          <p>Customized travel deals designed just for you and your family.</p>
+          <a href="#contact" class="hero-btn">Contact Us</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Arrow Buttons -->
+    <button class="prev-btn">&#10094;</button>
+    <button class="next-btn">&#10095;</button>
+
+    <!-- Slider Dots -->
+    <div class="dots-container">
+      <span class="dot active" onclick="currentSlide(0)"></span>
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+    </div>
+  </section>
+
+  <!-- Destinations Section -->
+  <section class="destinations-section" id="destinations">
+    <div class="section-header">
+      <h2>Popular Destinations</h2>
+      <p>Explore Sri Lanka's most iconic travel locations with Dhanuka Travel</p>
+    </div>
+
+    <div class="destinations-grid">
+      
+      <!-- Destination 1: Sigiriya -->
+      <div class="destination-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?auto=format&fit=crop&w=600&q=80" alt="Sigiriya">
+          <span class="badge">Heritage</span>
+        </div>
+        <div class="card-content">
+          <h3>Sigiriya Rock Fortress</h3>
+          <p>Ancient rock fortress featuring legendary frescoes and breathtaking panoramic views.</p>
+          <div class="card-footer">
+            <span class="price">From $50</span>
+            <a href="#book" class="card-btn">Explore</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Destination 2: Ella -->
+      <div class="destination-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&w=600&q=80" alt="Ella">
+          <span class="badge">Adventure</span>
+        </div>
+        <div class="card-content">
+          <h3>Ella Nine Arch Bridge</h3>
+          <p>Famous railway bridge nestled in lush green tea plantations and mountain mist.</p>
+          <div class="card-footer">
+            <span class="price">From $40</span>
+            <a href="#book" class="card-btn">Explore</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Destination 3: Mirissa -->
+      <div class="destination-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1512100356356-de1b84283e18?auto=format&fit=crop&w=600&q=80" alt="Mirissa">
+          <span class="badge">Beach</span>
+        </div>
+        <div class="card-content">
+          <h3>Mirissa Beach</h3>
+          <p>Golden sandy beaches, coconut tree hills, and thrilling whale watching tours.</p>
+          <div class="card-footer">
+            <span class="price">From $35</span>
+            <a href="#book" class="card-btn">Explore</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Destination 4: Nuwara Eliya -->
+      <div class="destination-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1588598198321-9735fd52455b?auto=format&fit=crop&w=600&q=80" alt="Nuwara Eliya">
+          <span class="badge">Relaxing</span>
+        </div>
+        <div class="card-content">
+          <h3>Nuwara Eliya</h3>
+          <p>Cool mountain climate, colonial architecture, cascading waterfalls, and tea gardens.</p>
+          <div class="card-footer">
+            <span class="price">From $45</span>
+            <a href="#book" class="card-btn">Explore</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Packages Section -->
+  <section class="packages-section" id="packages">
+    <div class="section-header">
+      <h2>Popular Tour Packages</h2>
+      <p>Choose the perfect travel experience curated by Dhanuka Travel</p>
+    </div>
+
+    <div class="packages-grid">
+
+      <!-- Package 1: Family Tour -->
+      <div class="package-card">
+        <div class="package-img">
+          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80" alt="Family Tour">
+          <span class="duration-tag">5 Days / 4 Nights</span>
+        </div>
+        <div class="package-content">
+          <h3>Family Paradise Tour</h3>
+          <p class="package-desc">Enjoy a memorable beach & nature tour with your loved ones across Sri Lanka.</p>
+          <ul class="package-features">
+            <li>✔️ Luxury Hotel Accommodation</li>
+            <li>✔️ Daily Breakfast & Dinner</li>
+            <li>✔️ Private Transport (Air-conditioned)</li>
+            <li>✔️ English Speaking Tour Guide</li>
+          </ul>
+          <div class="package-footer">
+            <div class="price-box">
+              <span class="price-label">Starting from</span>
+              <span class="price-amount">$350</span>
+            </div>
+            <a href="#book" class="package-btn">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Package 2: Honeymoon (Featured) -->
+      <div class="package-card featured">
+        <div class="featured-ribbon">Most Popular</div>
+        <div class="package-img">
+          <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=600&q=80" alt="Honeymoon Special">
+          <span class="duration-tag">4 Days / 3 Nights</span>
+        </div>
+        <div class="package-content">
+          <h3>Romantic Honeymoon Special</h3>
+          <p class="package-desc">Unforgettable romantic moments in luxury hill country resorts and beach villas.</p>
+          <ul class="package-features">
+            <li>✔️ 5-Star Luxury Resort Stay</li>
+            <li>✔️ Candlelight Dinners Included</li>
+            <li>✔️ Free Airport Transfer Service</li>
+            <li>✔️ Exclusive Sightseeing Tours</li>
+          </ul>
+          <div class="package-footer">
+            <div class="price-box">
+              <span class="price-label">Starting from</span>
+              <span class="price-amount">$480</span>
+            </div>
+            <a href="#book" class="package-btn">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Package 3: Wildlife Safari -->
+      <div class="package-card">
+        <div class="package-img">
+          <img src="https://images.unsplash.com/photo-1534567153574-2b12153a87f0?auto=format&fit=crop&w=600&q=80" alt="Wildlife Safari">
+          <span class="duration-tag">3 Days / 2 Nights</span>
+        </div>
+        <div class="package-content">
+          <h3>Wildlife & Safari Express</h3>
+          <p class="package-desc">Thrilling Yala & Udawalawe jeep safaris to see leopards, elephants & birds.</p>
+          <ul class="package-features">
+            <li>✔️ Eco Safari Lodge Stay</li>
+            <li>✔️ 4x4 Private Jeep Safaris</li>
+            <li>✔️ Park Entrance Tickets Included</li>
+            <li>✔️ Refreshments & All Meals</li>
+          </ul>
+          <div class="package-footer">
+            <div class="price-box">
+              <span class="price-label">Starting from</span>
+              <span class="price-amount">$280</span>
+            </div>
+            <a href="#book" class="package-btn">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section class="about-section" id="about">
+    <div class="about-container">
+      
+      <!-- Image Box -->
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=800&q=80" alt="About Dhanuka Travel">
+        <div class="experience-badge">
+          <span class="exp-years">10+</span>
+          <span class="exp-text">Years Experience</span>
+        </div>
+      </div>
+
+      <!-- Content Box -->
+      <div class="about-content">
+        <span class="sub-title">Who We Are</span>
+        <h2>Your Trusted Travel Partner in Sri Lanka</h2>
+        <p class="about-text">
+          Dhanuka Travel is dedicated to providing unforgettable holiday experiences across Sri Lanka. With over a decade of expertise in tourism, we create customized journeys tailored to your budget, style, and travel dreams.
+        </p>
+        
+        <!-- Stats Highlights -->
+        <div class="stats-grid">
+          <div class="stat-item">
+            <h3>5000+</h3>
+            <p>Happy Clients</p>
+          </div>
+          <div class="stat-item">
+            <h3>150+</h3>
+            <p>Tour Packages</p>
+          </div>
+          <div class="stat-item">
+            <h3>100%</h3>
+            <p>Safe & Reliable</p>
+          </div>
+          <div class="stat-item">
+            <h3>24/7</h3>
+            <p>Customer Support</p>
+          </div>
+        </div>
+
+        <a href="#contact" class="about-btn">Get In Touch</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact">
+    <div class="section-header">
+      <h2>Contact Us</h2>
+      <p>Get in touch with Dhanuka Travel for bookings, custom packages, and inquiries</p>
+    </div>
+
+    <div class="contact-container">
+      
+      <!-- Contact Info Box -->
+      <div class="contact-info">
+        <h3>Reach Out To Us</h3>
+        <p>Have questions or need a personalized tour? Contact our friendly team today!</p>
+
+        <div class="info-item">
+          <div class="info-icon">📍</div>
+          <div class="info-text">
+            <h4>Address</h4>
+            <p>No. 123, Beach Road, Colombo, Sri Lanka</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon">📞</div>
+          <div class="info-text">
+            <h4>Phone Number</h4>
+            <p>+94 77 123 4567 / +94 11 234 5678</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon">✉️</div>
+          <div class="info-text">
+            <h4>Email Address</h4>
+            <p>info@dhanukatravel.com</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon">⏰</div>
+          <div class="info-text">
+            <h4>Working Hours</h4>
+            <p>Mon - Sun: 8:00 AM - 8:00 PM</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form Box -->
+      <div class="contact-form-box">
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="John Doe" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" placeholder="example@email.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="+94 77 123 4567">
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message / Tour Inquiry</label>
+            <textarea id="message" rows="4" placeholder="Tell us about your trip plans..." required></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p>&copy; 2026 Dhanuka Travel. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Booking Modal Pop-up -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal-box">
+      <button class="close-btn" id="closeModal">&times;</button>
+      <h2>Book Your Trip</h2>
+      <p>Fill out the details below to reserve your travel package</p>
+
+      <form class="modal-form" id="bookingForm">
+        <div class="form-group">
+          <label for="bookPackage">Select Destination / Package</label>
+          <select id="bookPackage" required>
+            <option value="" disabled selected>Choose a package...</option>
+            <option value="Sigiriya">Sigiriya Rock Fortress</option>
+            <option value="Ella">Ella Nine Arch Bridge</option>
+            <option value="Mirissa">Mirissa Beach Tour</option>
+            <option value="Nuwara Eliya">Nuwara Eliya Getaway</option>
+            <option value="Family Paradise">Family Paradise Tour</option>
+            <option value="Honeymoon Special">Romantic Honeymoon Special</option>
+            <option value="Wildlife Safari">Wildlife & Safari Express</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="travelDate">Travel Date</label>
+            <input type="date" id="travelDate" required>
+          </div>
+          <div class="form-group">
+            <label for="guests">Guests / Persons</label>
+            <input type="number" id="guests" min="1" max="50" value="1" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="fullName">Your Full Name</label>
+          <input type="text" id="fullName" placeholder="John Doe" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phoneNum">Phone / WhatsApp Number</label>
+          <input type="tel" id="phoneNum" placeholder="+94 77 123 4567" required>
+        </div>
+
+        <button type="submit" class="confirm-btn">Confirm Booking</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
